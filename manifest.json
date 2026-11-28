@@ -1,0 +1,7 @@
+{
+    "name": "HawkTools",
+    "description": "Spam, Autotype, Autoreply",
+    "authors": [{"name": "Hawk", "id": "1458134643357253793"}],
+    "main": "HawkTools.js",
+    "version": "1.0.0"
+}
